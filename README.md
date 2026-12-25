@@ -1,25 +1,63 @@
 # Adrien Amasse
-**HOSPITALITY   /   AUTOMATION   /   PARIS**
 
-I’m a hospitality entrepreneur building tools for the people who answer guest enquiries, plan events and run independent venues.
+[Français](#français) · [English](#english) · [Me contacter / Contact me](https://github.com/aamasse/Vitrine-Hotellerie#me-contacter)
 
-My starting point is a question from the front desk. **When can a team confidently say yes to a guest?** I turn those decisions into small, testable examples that operators and developers can inspect together.
+## Français
+
+**Des outils pour les équipes qui accueillent : hôtels, lieux de réception, maisons d'hôtes.**
+
+Je suis entrepreneur dans l'hôtellerie, à Paris. Je conçois des assistants qui lisent les demandes, repèrent ce qui manque et préparent la réponse. L'équipe relit, décide et envoie.
+
+### À essayer : l'assistant commercial
+
+[![Une demande de mariage, l'alerte de capacité et le brouillon de réponse](https://raw.githubusercontent.com/aamasse/Vitrine-Hotellerie/main/images/demonstration.png)](https://aamasse.github.io/Vitrine-Hotellerie/)
+
+Collez une demande de mariage, de séminaire ou de séjour. L'assistant signale une salle trop petite, une date déjà prise ou une information absente, puis propose un brouillon.
+
+**[Ouvrir la démonstration](https://aamasse.github.io/Vitrine-Hotellerie/)** · [Voir le code](https://github.com/aamasse/Vitrine-Hotellerie)
+
+La démonstration s'ouvre dans le navigateur, sans compte. L'établissement et les clients sont inventés.
+
+### Pour les développeurs : peut-on privatiser le lieu ?
+
+Les chambres sont libres, mais personne n'a vérifié la salle. [hospitality-ai](https://github.com/aamasse/hospitality-ai) traite ce cas dans une petite fonction JavaScript, avec huit tests à lancer chez vous.
+
+### Mes règles
+
+- Une personne valide chaque message avant l'envoi.
+- Un prix ou une disponibilité inconnus deviennent une question.
+- Les données des clients restent privées. Les exemples publics sont fictifs.
+
+### Me contacter
+
+Vous dirigez un hôtel ou un lieu de réception ? [Écrivez-moi](https://github.com/aamasse/Vitrine-Hotellerie#me-contacter) en décrivant une demande qui vous prend trop de temps.
 
 ---
 
-### 01  /  [Can we offer exclusive hire? →](https://github.com/aamasse/hospitality-ai)
+## English
 
-A wedding enquiry comes in. The rooms are available. The hall is missing from the response. Try eight scenarios in JavaScript and see when the assistant should ask for more information.
+**Tools for the teams who welcome guests: hotels, event venues and guest houses.**
 
-[Read the decision rules](https://github.com/aamasse/hospitality-ai/blob/main/venue.mjs) · [Explore the tests](https://github.com/aamasse/hospitality-ai/blob/main/venue.test.mjs)
+I'm a hospitality entrepreneur based in Paris. I build assistants that read enquiries, spot what's missing and prepare the reply. The team reviews, decides and sends.
 
----
+### Try it: the sales assistant
 
-### What I work with
+Paste a wedding, seminar or stay enquiry in French. The assistant flags a room that's too small, a date that's already taken or missing information, then drafts a reply.
 
-| Operations | Engineering |
-| --- | --- |
-| Guest enquiries and event planning | JavaScript, n8n and APIs |
-| Inventory and human review | Agent tools and automated tests |
+**[Open the demo](https://aamasse.github.io/Vitrine-Hotellerie/)** (in French) · [See the code](https://github.com/aamasse/Vitrine-Hotellerie)
 
-**Have a tricky hospitality scenario?** [Share a fictional example](https://github.com/aamasse/hospitality-ai/issues/new) in English or French. Please keep guest information private.
+The demo runs in your browser, with no account. The venue and guests are fictional.
+
+### For developers: can we offer exclusive hire?
+
+The bedrooms are free, but nobody has checked the hall. [hospitality-ai](https://github.com/aamasse/hospitality-ai) handles this case in a small JavaScript function, with eight tests you can run yourself.
+
+### My rules
+
+- A person approves every message before it's sent.
+- An unknown price or availability becomes a question.
+- Guest data stays private. Public examples are fictional.
+
+### Contact me
+
+Do you run a hotel or an event venue? [Write to me](https://github.com/aamasse/Vitrine-Hotellerie#me-contacter), in English or French, about an enquiry that takes too much of your time.
