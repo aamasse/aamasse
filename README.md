@@ -18,6 +18,10 @@ Collez une demande de mariage, de séminaire ou de séjour. L'assistant signale 
 
 La démonstration s'ouvre dans le navigateur, sans compte. L'établissement et les clients sont inventés.
 
+### À calculer : le coût des demandes sans réponse
+
+Cinq chiffres suffisent pour estimer le chiffre d'affaires en jeu. **[Faire le calcul](https://aamasse.github.io/Vitrine-Hotellerie/calculateur/)**
+
 ### Pour les développeurs : peut-on privatiser le lieu ?
 
 Les chambres sont libres, mais personne n'a vérifié la salle. [hospitality-ai](https://github.com/aamasse/hospitality-ai) traite ce cas dans une petite fonction JavaScript, avec huit tests à lancer chez vous.
@@ -47,6 +51,10 @@ Paste a wedding, seminar or stay enquiry in French. The assistant flags a room t
 **[Open the demo](https://aamasse.github.io/Vitrine-Hotellerie/)** (in French) · [See the project](https://github.com/aamasse/Vitrine-Hotellerie/blob/main/README.en.md)
 
 The demo runs in your browser, with no account. The venue and guests are fictional.
+
+### Work it out: the cost of unanswered enquiries
+
+Five numbers are enough to estimate the revenue at stake. **[Open the calculator](https://aamasse.github.io/Vitrine-Hotellerie/calculateur/)** (in French)
 
 ### For developers: can we offer exclusive hire?
 
