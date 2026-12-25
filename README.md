@@ -1,6 +1,6 @@
 # Adrien Amasse
 
-[Français](#français) · [English](#english) · [Me contacter / Contact me](https://github.com/aamasse/Vitrine-Hotellerie#me-contacter)
+[Français](#français) · [English](#english) · [Me contacter](https://github.com/aamasse/Vitrine-Hotellerie#me-contacter) · [Contact me](https://github.com/aamasse/Vitrine-Hotellerie/blob/main/README.en.md#contact-me)
 
 ## Français
 
@@ -44,7 +44,7 @@ I'm a hospitality entrepreneur based in Paris. I build assistants that read enqu
 
 Paste a wedding, seminar or stay enquiry in French. The assistant flags a room that's too small, a date that's already taken or missing information, then drafts a reply.
 
-**[Open the demo](https://aamasse.github.io/Vitrine-Hotellerie/)** (in French) · [See the code](https://github.com/aamasse/Vitrine-Hotellerie)
+**[Open the demo](https://aamasse.github.io/Vitrine-Hotellerie/)** (in French) · [See the project](https://github.com/aamasse/Vitrine-Hotellerie/blob/main/README.en.md)
 
 The demo runs in your browser, with no account. The venue and guests are fictional.
 
@@ -60,4 +60,4 @@ The bedrooms are free, but nobody has checked the hall. [hospitality-ai](https:/
 
 ### Contact me
 
-Do you run a hotel or an event venue? [Write to me](https://github.com/aamasse/Vitrine-Hotellerie#me-contacter), in English or French, about an enquiry that takes too much of your time.
+Do you run a hotel or an event venue? [Write to me](https://github.com/aamasse/Vitrine-Hotellerie/blob/main/README.en.md#contact-me), in English or French, about an enquiry that takes too much of your time.
